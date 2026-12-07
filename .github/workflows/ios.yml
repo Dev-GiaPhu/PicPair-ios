@@ -6,6 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
+          cd Build
           xcodebuild -project Unity-iPhone.xcodeproj -scheme Unity-iPhone \
             -configuration Release -sdk iphoneos -derivedDataPath out \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
@@ -13,4 +14,4 @@ jobs:
           cp -r out/Build/Products/Release-iphoneos/*.app Payload/
           zip -r PicPair.ipa Payload
       - uses: actions/upload-artifact@v4
-        with: { name: PicPair-ipa, path: PicPair.ipa }
+        with: { name: PicPair-ipa, path: Build/PicPair.ipa }
