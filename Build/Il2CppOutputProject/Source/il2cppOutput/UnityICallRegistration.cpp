@@ -1134,6 +1134,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_AudioSource_set_playOnAwake_Injected();
 		Register_UnityEngine_AudioSource_set_playOnAwake_Injected();
 
+		//System.Void UnityEngine.AudioSource::set_priority_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_AudioSource_set_priority_Injected();
+		Register_UnityEngine_AudioSource_set_priority_Injected();
+
 		//System.Void UnityEngine.AudioSource::set_resource_Injected(System.IntPtr,System.IntPtr)
 		void Register_UnityEngine_AudioSource_set_resource_Injected();
 		Register_UnityEngine_AudioSource_set_resource_Injected();

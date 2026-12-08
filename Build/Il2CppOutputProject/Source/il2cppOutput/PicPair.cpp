@@ -3239,6 +3239,7 @@ struct BlockScreen_t25EE5AB839FC3BA4C561A03094BBA7776D22BCFE  : public ScreenBas
 	int32_t ___dragPointer;
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___dragTarget;
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___grabOffset;
+	bool ___touchLift;
 	int32_t ___hoverRow;
 	int32_t ___hoverCol;
 	List_1_t524AA52218730C1F34ECD6B5431C1EF28C50E95B* ___swapped;

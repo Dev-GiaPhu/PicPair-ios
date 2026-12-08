@@ -1166,8 +1166,8 @@ struct SampleFramesHandler_tFE84FF9BBCEFB880D46227188F375BEF680AAA30;
 struct AudioConfigurationChangeHandler_tE071B0CBA3B3A77D3E41F5FCB65B4017885B3177;
 struct OnFinishedCulling_t94AEBB560F52F9A2FF21D11548FFE40CCF5417E1;
 struct OnPerformCulling_t02E073FD42F34E90694BF7D1C321EC8007FB45F2;
-struct U3CU3Ec__DisplayClass72_0_tCA8F75A40A2FA994DB84C7E599A05B7BD1C93653;
-struct U3CU3Ec__DisplayClass73_0_t47376E9A84ABDD9FE0DA80D208FB9FC9708A3407;
+struct U3CU3Ec__DisplayClass74_0_t91520F2CB725DB1E3E14F22BA44B5901524ADB3E;
+struct U3CU3Ec__DisplayClass75_0_t2509A3B1BD6CA29D34830E3FFB2484D73D972836;
 struct PieceView_t8FEC2F8ADC9DD837D2C21C6E78510EA86A4534D6;
 struct U3CU3Ec__DisplayClass22_0_t419097BAE271D88AE9E2145A32C8CA8D5A65F76D;
 struct U3CU3Ec__DisplayClass25_0_t24B6BE8A611AB2D89FBEA32FC4E4C7ADE6648F62;
@@ -3336,38 +3336,38 @@ struct U3CU3Ec__DisplayClass4_0_t2A6CFABF08758457CF3CA8F03FC585A28F251E1A  : pub
 struct U3CU3Ec_tF483975126A4BA988F07F92ECE0DFB52F61A9100  : public RuntimeObject
 {
 };
-struct U3CU3Ec__DisplayClass71_0_t0CAD7F46A278E024FBD94215F9D9100AEA0BD2BD  : public RuntimeObject
+struct U3CU3Ec__DisplayClass73_0_t47376E9A84ABDD9FE0DA80D208FB9FC9708A3407  : public RuntimeObject
 {
 	BlockScreen_t25EE5AB839FC3BA4C561A03094BBA7776D22BCFE* ___U3CU3E4__this;
 	int32_t ___id;
 };
-struct U3CU3Ec__DisplayClass72_1_t0CFC8551551028C3566584C68B960203EF49D022  : public RuntimeObject
+struct U3CU3Ec__DisplayClass74_1_t2F968CBA3A1DBE627627238AECDE7EE4C62E01AF  : public RuntimeObject
 {
 	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___t;
-	U3CU3Ec__DisplayClass72_0_tCA8F75A40A2FA994DB84C7E599A05B7BD1C93653* ___CSU24U3CU3E8__locals1;
+	U3CU3Ec__DisplayClass74_0_t91520F2CB725DB1E3E14F22BA44B5901524ADB3E* ___CSU24U3CU3E8__locals1;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___U3CU3E9__2;
 };
-struct U3CU3Ec__DisplayClass73_0_t47376E9A84ABDD9FE0DA80D208FB9FC9708A3407  : public RuntimeObject
+struct U3CU3Ec__DisplayClass75_0_t2509A3B1BD6CA29D34830E3FFB2484D73D972836  : public RuntimeObject
 {
 	bool ___row;
 };
-struct U3CU3Ec__DisplayClass73_1_t19D1E559C89E6CF82011B7505564A019B26B287C  : public RuntimeObject
+struct U3CU3Ec__DisplayClass75_1_tBCA0246E8C78A4089B598E4D11671A8F3D59B47F  : public RuntimeObject
 {
 	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___rt;
 	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* ___img;
-	U3CU3Ec__DisplayClass73_0_t47376E9A84ABDD9FE0DA80D208FB9FC9708A3407* ___CSU24U3CU3E8__locals1;
+	U3CU3Ec__DisplayClass75_0_t2509A3B1BD6CA29D34830E3FFB2484D73D972836* ___CSU24U3CU3E8__locals1;
 };
-struct U3CU3Ec__DisplayClass74_0_t91520F2CB725DB1E3E14F22BA44B5901524ADB3E  : public RuntimeObject
+struct U3CU3Ec__DisplayClass76_0_tBC2D0904C1115A5EE72ACAEE1F0C9B22FCD39372  : public RuntimeObject
 {
 	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* ___img;
 };
-struct U3CU3Ec__DisplayClass76_0_tBC2D0904C1115A5EE72ACAEE1F0C9B22FCD39372  : public RuntimeObject
+struct U3CU3Ec__DisplayClass78_0_t7CE5C0A9018964E49EB167BE55A0107EA4F06B3A  : public RuntimeObject
 {
 	BlockScreen_t25EE5AB839FC3BA4C561A03094BBA7776D22BCFE* ___U3CU3E4__this;
 	int32_t ___score;
 	int32_t ___from;
 };
-struct U3CU3Ec__DisplayClass77_0_t9B854DD0B691C09C78D5DA4A40B80286EA6848D0  : public RuntimeObject
+struct U3CU3Ec__DisplayClass79_0_tF5EA4265D69C4A20FEB3C6257122425BA0DC8335  : public RuntimeObject
 {
 	int32_t ___id;
 	BlockScreen_t25EE5AB839FC3BA4C561A03094BBA7776D22BCFE* ___U3CU3E4__this;
@@ -26659,7 +26659,7 @@ struct AspectMode_tF6129E542D85CDCF51C583861975092B857776F5
 {
 	int32_t ___value__;
 };
-struct U3CU3Ec__DisplayClass72_0_tCA8F75A40A2FA994DB84C7E599A05B7BD1C93653  : public RuntimeObject
+struct U3CU3Ec__DisplayClass74_0_t91520F2CB725DB1E3E14F22BA44B5901524ADB3E  : public RuntimeObject
 {
 	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color;
 	int32_t ___fxCount;
@@ -39389,6 +39389,7 @@ struct BlockScreen_t25EE5AB839FC3BA4C561A03094BBA7776D22BCFE  : public ScreenBas
 	int32_t ___dragPointer;
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___dragTarget;
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___grabOffset;
+	bool ___touchLift;
 	int32_t ___hoverRow;
 	int32_t ___hoverCol;
 	List_1_t524AA52218730C1F34ECD6B5431C1EF28C50E95B* ___swapped;
@@ -41643,7 +41644,7 @@ struct U3CU3Ec_t065244E368CF3CE605FADF67DEC0CF295C4494E5_StaticFields
 struct U3CU3Ec_tF483975126A4BA988F07F92ECE0DFB52F61A9100_StaticFields
 {
 	U3CU3Ec_tF483975126A4BA988F07F92ECE0DFB52F61A9100* ___U3CU3E9;
-	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___U3CU3E9__77_2;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___U3CU3E9__79_2;
 };
 struct U3CU3Ec_t31BBF66A102A3EA00A49723B784623B8E395FD8E_StaticFields
 {
@@ -47267,21 +47268,21 @@ const Il2CppTypeDefinitionSizes g_typeDefinitionSize7174 = { sizeof(PieceView_t8
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize7175;
 const Il2CppTypeDefinitionSizes g_typeDefinitionSize7175 = { sizeof(U3CU3Ec_tF483975126A4BA988F07F92ECE0DFB52F61A9100), -1, sizeof(U3CU3Ec_tF483975126A4BA988F07F92ECE0DFB52F61A9100_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize7176;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize7176 = { sizeof(U3CU3Ec__DisplayClass71_0_t0CAD7F46A278E024FBD94215F9D9100AEA0BD2BD), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize7176 = { sizeof(U3CU3Ec__DisplayClass73_0_t47376E9A84ABDD9FE0DA80D208FB9FC9708A3407), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize7177;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize7177 = { sizeof(U3CU3Ec__DisplayClass72_0_tCA8F75A40A2FA994DB84C7E599A05B7BD1C93653), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize7177 = { sizeof(U3CU3Ec__DisplayClass74_0_t91520F2CB725DB1E3E14F22BA44B5901524ADB3E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize7178;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize7178 = { sizeof(U3CU3Ec__DisplayClass72_1_t0CFC8551551028C3566584C68B960203EF49D022), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize7178 = { sizeof(U3CU3Ec__DisplayClass74_1_t2F968CBA3A1DBE627627238AECDE7EE4C62E01AF), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize7179;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize7179 = { sizeof(U3CU3Ec__DisplayClass73_0_t47376E9A84ABDD9FE0DA80D208FB9FC9708A3407), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize7179 = { sizeof(U3CU3Ec__DisplayClass75_0_t2509A3B1BD6CA29D34830E3FFB2484D73D972836), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize7180;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize7180 = { sizeof(U3CU3Ec__DisplayClass73_1_t19D1E559C89E6CF82011B7505564A019B26B287C), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize7180 = { sizeof(U3CU3Ec__DisplayClass75_1_tBCA0246E8C78A4089B598E4D11671A8F3D59B47F), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize7181;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize7181 = { sizeof(U3CU3Ec__DisplayClass74_0_t91520F2CB725DB1E3E14F22BA44B5901524ADB3E), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize7181 = { sizeof(U3CU3Ec__DisplayClass76_0_tBC2D0904C1115A5EE72ACAEE1F0C9B22FCD39372), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize7182;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize7182 = { sizeof(U3CU3Ec__DisplayClass76_0_tBC2D0904C1115A5EE72ACAEE1F0C9B22FCD39372), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize7182 = { sizeof(U3CU3Ec__DisplayClass78_0_t7CE5C0A9018964E49EB167BE55A0107EA4F06B3A), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize7183;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize7183 = { sizeof(U3CU3Ec__DisplayClass77_0_t9B854DD0B691C09C78D5DA4A40B80286EA6848D0), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize7183 = { sizeof(U3CU3Ec__DisplayClass79_0_tF5EA4265D69C4A20FEB3C6257122425BA0DC8335), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize7184;
 const Il2CppTypeDefinitionSizes g_typeDefinitionSize7184 = { sizeof(BlockScreen_t25EE5AB839FC3BA4C561A03094BBA7776D22BCFE), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize7185;
