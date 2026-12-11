@@ -1,4 +1,0 @@
-System.Core.dll
-UnityEngine.CoreModule.dll
-UnityEngine.JSONSerializeModule.dll
-mscorlib.dll
