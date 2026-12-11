@@ -12,7 +12,9 @@ extern void DownloadedTextureParams_set_readable_m97C160C991808985618C29DF90DD45
 extern void DownloadedTextureParams_SetFlags_m44125E677087DA7F9E9F1E2A0F8E70AE1F713EBE (void);
 extern void DownloadHandlerTexture_Create_mE4E6F50B4BC1A964CFF40C3AC05A2E6E99C6ACE4 (void);
 extern void DownloadHandlerTexture_InternalCreateTexture_mBE69134E71CFA8EA6931771A402A8406D26D039A (void);
+extern void DownloadHandlerTexture__ctor_mA6C92B03C55BEF004327BB6BCF65DDFBC9C32448 (void);
 extern void DownloadHandlerTexture__ctor_m29775B9DEA2C54AE7EFED3550C31AB4D5CF58AD8 (void);
+extern void DownloadHandlerTexture__ctor_m79DADBA1BC90997C934A05AD8DA0A1BDB684CA66 (void);
 extern void DownloadHandlerTexture_GetNativeData_m241724A953EC64E660235D0A0374EFACE1B0779A (void);
 extern void DownloadHandlerTexture_Dispose_m8B9EB903164BC27743144F900697F7B98A4725EB (void);
 extern void DownloadHandlerTexture_get_texture_m170B5539995EB5984E98E426F52983589F7BEB7C (void);
@@ -21,15 +23,22 @@ extern void DownloadHandlerTexture_GetContent_m86BC88F58305A1B21C21CE7D826581979
 extern void DownloadHandlerTexture_Create_Injected_m86E5840C23E23813F04F98CDE0A11979B42A5F70 (void);
 extern void DownloadHandlerTexture_InternalGetTextureNative_Injected_mDF24B80A618125CF190BED435749BD5B280A16D7 (void);
 extern void BindingsMarshaller_ConvertToNative_m8E5A9372411335423FFFA7AB64D18304E5743723 (void);
+extern void UnityWebRequestTexture_GetTexture_mEEC74BBC5190D4012A0B87C5D439AF59E22EF2EF (void);
+extern void UnityWebRequestTexture_GetTexture_m47FFAEAE766DA6D30DB0B4AF65FE0B490EB469BF (void);
 extern void UnityWebRequestTexture_GetTexture_m45F855106C834021AC0DFA25FE31BA14C42693CA (void);
-static Il2CppMethodPointer s_methodPointers[15] = 
+extern void UnityWebRequestTexture_GetTexture_m590C9AC6E6C967F14803414669B0E15E15524392 (void);
+extern void UnityWebRequestTexture_GetTexture_m1188F82479454504816748FA65481B91A99E72D6 (void);
+extern void UnityWebRequestTexture_GetTexture_mB5F1B89A3F71ED6C1DA26260012FB3590EC22C34 (void);
+static Il2CppMethodPointer s_methodPointers[22] = 
 {
 	DownloadedTextureParams_get_Default_mB6A1ECF1CB3173FD7FFC40EFAB5327CC19C2B14F,
 	DownloadedTextureParams_set_readable_m97C160C991808985618C29DF90DD45043142E0A9,
 	DownloadedTextureParams_SetFlags_m44125E677087DA7F9E9F1E2A0F8E70AE1F713EBE,
 	DownloadHandlerTexture_Create_mE4E6F50B4BC1A964CFF40C3AC05A2E6E99C6ACE4,
 	DownloadHandlerTexture_InternalCreateTexture_mBE69134E71CFA8EA6931771A402A8406D26D039A,
+	DownloadHandlerTexture__ctor_mA6C92B03C55BEF004327BB6BCF65DDFBC9C32448,
 	DownloadHandlerTexture__ctor_m29775B9DEA2C54AE7EFED3550C31AB4D5CF58AD8,
+	DownloadHandlerTexture__ctor_m79DADBA1BC90997C934A05AD8DA0A1BDB684CA66,
 	DownloadHandlerTexture_GetNativeData_m241724A953EC64E660235D0A0374EFACE1B0779A,
 	DownloadHandlerTexture_Dispose_m8B9EB903164BC27743144F900697F7B98A4725EB,
 	DownloadHandlerTexture_get_texture_m170B5539995EB5984E98E426F52983589F7BEB7C,
@@ -38,7 +47,12 @@ static Il2CppMethodPointer s_methodPointers[15] =
 	DownloadHandlerTexture_Create_Injected_m86E5840C23E23813F04F98CDE0A11979B42A5F70,
 	DownloadHandlerTexture_InternalGetTextureNative_Injected_mDF24B80A618125CF190BED435749BD5B280A16D7,
 	BindingsMarshaller_ConvertToNative_m8E5A9372411335423FFFA7AB64D18304E5743723,
+	UnityWebRequestTexture_GetTexture_mEEC74BBC5190D4012A0B87C5D439AF59E22EF2EF,
+	UnityWebRequestTexture_GetTexture_m47FFAEAE766DA6D30DB0B4AF65FE0B490EB469BF,
 	UnityWebRequestTexture_GetTexture_m45F855106C834021AC0DFA25FE31BA14C42693CA,
+	UnityWebRequestTexture_GetTexture_m590C9AC6E6C967F14803414669B0E15E15524392,
+	UnityWebRequestTexture_GetTexture_m1188F82479454504816748FA65481B91A99E72D6,
+	UnityWebRequestTexture_GetTexture_mB5F1B89A3F71ED6C1DA26260012FB3590EC22C34,
 };
 extern void DownloadedTextureParams_set_readable_m97C160C991808985618C29DF90DD45043142E0A9_AdjustorThunk (void);
 extern void DownloadedTextureParams_SetFlags_m44125E677087DA7F9E9F1E2A0F8E70AE1F713EBE_AdjustorThunk (void);
@@ -47,29 +61,36 @@ static Il2CppTokenAdjustorThunkPair s_adjustorThunks[2] =
 	{ 0x06000002, DownloadedTextureParams_set_readable_m97C160C991808985618C29DF90DD45043142E0A9_AdjustorThunk },
 	{ 0x06000003, DownloadedTextureParams_SetFlags_m44125E677087DA7F9E9F1E2A0F8E70AE1F713EBE_AdjustorThunk },
 };
-static const int32_t s_InvokerIndices[15] = 
+static const int32_t s_InvokerIndices[22] = 
 {
-	24792,
-	10637,
-	5570,
-	19985,
-	10676,
-	10637,
-	12866,
-	14327,
-	14115,
-	14115,
-	23330,
-	19983,
-	23236,
-	23237,
-	20085,
+	26311,
+	11633,
+	6452,
+	21312,
+	11674,
+	15354,
+	11633,
+	11674,
+	13882,
+	15354,
+	15140,
+	15140,
+	24800,
+	21310,
+	24701,
+	24702,
+	24800,
+	24800,
+	21419,
+	21419,
+	21423,
+	21423,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_UnityWebRequestTextureModule_CodeGenModule;
 const Il2CppCodeGenModule g_UnityEngine_UnityWebRequestTextureModule_CodeGenModule = 
 {
 	"UnityEngine.UnityWebRequestTextureModule.dll",
-	15,
+	22,
 	s_methodPointers,
 	2,
 	s_adjustorThunks,
