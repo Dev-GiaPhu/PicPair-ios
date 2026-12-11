@@ -28,6 +28,12 @@
     <string>3</string>
     <key>LSRequiresIPhoneOS</key>
     <true />
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>The app requires access to Photos to save media to it.</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>The app requires access to Photos to interact with it.</string>
+    <key>PHPhotoLibraryPreventAutomaticLimitedAccessAlert</key>
+    <true />
     <key>UIApplicationSceneManifest</key>
     <dict>
       <key>UIApplicationSupportsMultipleScenes</key>
