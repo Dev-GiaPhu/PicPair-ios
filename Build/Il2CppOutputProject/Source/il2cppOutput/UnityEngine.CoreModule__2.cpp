@@ -95,7 +95,6 @@ struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2;
 struct Exception_t;
 struct Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E;
 struct GraphicsTexture_t19512430374E57618BE53F8C0542E9A3891908FF;
-struct Handheld_tD0463F933E6DBCDBCC1147383C488C9E99FCA0D3;
 struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
 struct IFormatProvider_tC202922D43BFF3525109ABF3FB79625F5646AB52;
 struct IFormattable_t235A539BD9771E1E118DB99384BA8385D2F971CA;
@@ -852,10 +851,6 @@ struct ByReference_1_tC00E272CA69BF0EE3939D1F6DB60E788290A8313
 {
 	intptr_t ____value;
 };
-struct ActivityIndicatorStyle_t64EEEC2D84A1285EAEC8E725427DC2C76BB18201 
-{
-	int32_t ___value__;
-};
 struct AnisotropicFiltering_t4D9AB1E10B26E9F81E6209E1346D588E15EABBEA 
 {
 	int32_t ___value__;
@@ -938,14 +933,6 @@ struct Exception_t_marshaled_com
 	int32_t ___caught_in_unmanaged;
 };
 struct FilterMode_t4AD57F1A3FE272D650E0E688BA044AE872BD2A34 
-{
-	int32_t ___value__;
-};
-struct FullScreenMovieControlMode_t07431BBA71A92FF7121F59DBBF19701198E64B84 
-{
-	int32_t ___value__;
-};
-struct FullScreenMovieScalingMode_tF79E3529CAA3DEDB013FFD67C3C5824086E9C1F7 
 {
 	int32_t ___value__;
 };
@@ -2265,12 +2252,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderTextureDescriptor_set_bindMS_m40A5
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RenderTextureDescriptor_get_useDynamicScale_m84AB51F1599AB6641C254F06EE7431AFBACEF60A (RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RenderTextureDescriptor_get_useDynamicScaleExplicit_m3738AB9F5FDCCF555A2114ADE85868096533D12D (RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderTextureDescriptor_set_useDynamicScaleExplicit_mCD3F6ED735E78958848AE30CBF9025DA4E29FA71 (RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46* __this, bool ___0_value, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Handheld_PlayFullScreenMovie_Bindings_mD72DCBF72EB5A6E97FD7799D7D6F54FF9DC03F19 (String_t* ___0_path, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_bgColor, int32_t ___2_controlMode, int32_t ___3_scalingMode, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_black_mB50217951591A045844C61E7FF31EEE3FEF16737_inline (const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Handheld_PlayFullScreenMovie_Bindings_Injected_m6466BFB205726BC150035CDC6D2C61431DDB4744 (ManagedSpanWrapper_tE7FC4BBB631B130757F8DEB15853D98FD3D5DC0E* ___0_path, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_bgColor, int32_t ___2_controlMode, int32_t ___3_scalingMode, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Handheld_GetUse32BitDisplayBuffer_Bindings_m171A3754FA6A98255915C3DDA5B6D3C14DE36778 (const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Handheld_SetActivityIndicatorStyleImpl_Bindings_m73CAFADCB79BBB94FABF363AC853B238DEEB872E (int32_t ___0_style, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Hash128__ctor_m4C7478EE2EED2085265B895E483B128CCAA6D011 (Hash128_t93367F504B687578F893CDBCD13FB95AC8A87A40* __this, uint32_t ___0_u32_0, uint32_t ___1_u32_1, uint32_t ___2_u32_2, uint32_t ___3_u32_3, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Hash128__ctor_m0B61E717B3FF7D7BBD8FF12C8C8327C18A2AAAF3 (Hash128_t93367F504B687578F893CDBCD13FB95AC8A87A40* __this, uint64_t ___0_u64_0, uint64_t ___1_u64_1, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Hash128_op_LessThan_mD2B90720E6C871528BB20F19FED34883A5BC8A43 (Hash128_t93367F504B687578F893CDBCD13FB95AC8A87A40 ___0_x, Hash128_t93367F504B687578F893CDBCD13FB95AC8A87A40 ___1_y, const RuntimeMethod* method) ;
@@ -2308,6 +2289,7 @@ inline intptr_t MarshalledUnityObject_Marshal_TisTexture2D_tE6505BC111DD8A424A9D
 	return ((  intptr_t (*) (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*, const RuntimeMethod*))MarshalledUnityObject_Marshal_TisRuntimeObject_m286B34400A212037E8EBD53DBFEAD7D23CDE8051_gshared_inline)(___0_obj, method);
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Cursor_SetCursor_Injected_m651C409986D99F22746CC3E68D7FA770CAEC0940 (intptr_t ___0_texture, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* ___1_hotspot, int32_t ___2_cursorMode, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Logger_set_logHandler_mD2A80ADC7D4155C91B68EAE1FDBD7ECBF6DB49D3_inline (Logger_t608FFEA1E140B6BE2CCB01C86ACB219533C172A0* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Logger_set_logEnabled_m3FBDDB7D1C5D9854C0F32ED6F7AB0348F286F52E_inline (Logger_t608FFEA1E140B6BE2CCB01C86ACB219533C172A0* __this, bool ___0_value, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Logger_set_filterLogType_m8EF119582F4975FE3D297EE71F9D3E1CFEA7AB74_inline (Logger_t608FFEA1E140B6BE2CCB01C86ACB219533C172A0* __this, int32_t ___0_value, const RuntimeMethod* method) ;
@@ -19387,189 +19369,6 @@ IL2CPP_EXTERN_C  void MipmapLimitDescriptor__ctor_mE4C09684B8B0FEB472B52F6738911
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Handheld_PlayFullScreenMovie_mDB505861487122E424BEB499DDED0A17DC19430E (String_t* ___0_path, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_bgColor, int32_t ___2_controlMode, int32_t ___3_scalingMode, const RuntimeMethod* method) 
-{
-	bool V_0 = false;
-	{
-		String_t* L_0 = ___0_path;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_1 = ___1_bgColor;
-		int32_t L_2 = ___2_controlMode;
-		int32_t L_3 = ___3_scalingMode;
-		bool L_4;
-		L_4 = Handheld_PlayFullScreenMovie_Bindings_mD72DCBF72EB5A6E97FD7799D7D6F54FF9DC03F19(L_0, L_1, L_2, L_3, NULL);
-		V_0 = L_4;
-		goto IL_000d;
-	}
-
-IL_000d:
-	{
-		bool L_5 = V_0;
-		return L_5;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Handheld_PlayFullScreenMovie_m1FF9CB627C9E28943FEF496DA21B41212CEB834B (String_t* ___0_path, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_bgColor, int32_t ___2_controlMode, const RuntimeMethod* method) 
-{
-	int32_t V_0 = 0;
-	bool V_1 = false;
-	{
-		V_0 = 1;
-		String_t* L_0 = ___0_path;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_1 = ___1_bgColor;
-		int32_t L_2 = ___2_controlMode;
-		int32_t L_3 = V_0;
-		bool L_4;
-		L_4 = Handheld_PlayFullScreenMovie_Bindings_mD72DCBF72EB5A6E97FD7799D7D6F54FF9DC03F19(L_0, L_1, L_2, L_3, NULL);
-		V_1 = L_4;
-		goto IL_000f;
-	}
-
-IL_000f:
-	{
-		bool L_5 = V_1;
-		return L_5;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Handheld_PlayFullScreenMovie_m54EC41BA62AC8D108ECA07021247AE7DD82E5B55 (String_t* ___0_path, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_bgColor, const RuntimeMethod* method) 
-{
-	int32_t V_0 = 0;
-	int32_t V_1 = 0;
-	bool V_2 = false;
-	{
-		V_0 = 1;
-		V_1 = 0;
-		String_t* L_0 = ___0_path;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_1 = ___1_bgColor;
-		int32_t L_2 = V_1;
-		int32_t L_3 = V_0;
-		bool L_4;
-		L_4 = Handheld_PlayFullScreenMovie_Bindings_mD72DCBF72EB5A6E97FD7799D7D6F54FF9DC03F19(L_0, L_1, L_2, L_3, NULL);
-		V_2 = L_4;
-		goto IL_0011;
-	}
-
-IL_0011:
-	{
-		bool L_5 = V_2;
-		return L_5;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Handheld_PlayFullScreenMovie_m35284F5349FBB6F79D55572E2411D6DB88927FE5 (String_t* ___0_path, const RuntimeMethod* method) 
-{
-	int32_t V_0 = 0;
-	int32_t V_1 = 0;
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	bool V_3 = false;
-	{
-		V_0 = 1;
-		V_1 = 0;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
-		L_0 = Color_get_black_mB50217951591A045844C61E7FF31EEE3FEF16737_inline(NULL);
-		V_2 = L_0;
-		String_t* L_1 = ___0_path;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_2 = V_2;
-		int32_t L_3 = V_1;
-		int32_t L_4 = V_0;
-		bool L_5;
-		L_5 = Handheld_PlayFullScreenMovie_Bindings_mD72DCBF72EB5A6E97FD7799D7D6F54FF9DC03F19(L_1, L_2, L_3, L_4, NULL);
-		V_3 = L_5;
-		goto IL_0017;
-	}
-
-IL_0017:
-	{
-		bool L_6 = V_3;
-		return L_6;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Handheld_PlayFullScreenMovie_Bindings_mD72DCBF72EB5A6E97FD7799D7D6F54FF9DC03F19 (String_t* ___0_path, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_bgColor, int32_t ___2_controlMode, int32_t ___3_scalingMode, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ReadOnlySpan_1_GetPinnableReference_mB710059C1A1A30270065958DE8345808C6683638_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ReadOnlySpan_1_get_Length_m36BD32453530B535FE60A8123643219FEAABC351_RuntimeMethod_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	Il2CppChar* V_1 = NULL;
-	ManagedSpanWrapper_tE7FC4BBB631B130757F8DEB15853D98FD3D5DC0E V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	bool V_3 = false;
-	{
-		auto __finallyBlock = il2cpp::utils::Finally([&]
-		{
-
-FINALLY_0038:
-			{
-				V_1 = (Il2CppChar*)((uintptr_t)0);
-				return;
-			}
-		});
-		try
-		{
-			{
-				String_t* L_0 = ___0_path;
-				bool L_1;
-				L_1 = StringMarshaller_TryMarshalEmptyOrNullString_m615203C511071D59295D889AB136575DFFEA90A6_inline(L_0, (&V_2), NULL);
-				if (L_1)
-				{
-					goto IL_0029_1;
-				}
-			}
-			{
-				String_t* L_2 = ___0_path;
-				ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 L_3;
-				L_3 = MemoryExtensions_AsSpan_m0EB07912D71097A8B05F586158966837F5C3DB38_inline(L_2, NULL);
-				V_0 = L_3;
-				Il2CppChar* L_4;
-				L_4 = ReadOnlySpan_1_GetPinnableReference_mB710059C1A1A30270065958DE8345808C6683638((&V_0), ReadOnlySpan_1_GetPinnableReference_mB710059C1A1A30270065958DE8345808C6683638_RuntimeMethod_var);
-				V_1 = L_4;
-				Il2CppChar* L_5 = V_1;
-				int32_t L_6;
-				L_6 = ReadOnlySpan_1_get_Length_m36BD32453530B535FE60A8123643219FEAABC351_inline((&V_0), ReadOnlySpan_1_get_Length_m36BD32453530B535FE60A8123643219FEAABC351_RuntimeMethod_var);
-				ManagedSpanWrapper__ctor_mB29647A21BB87EA4DF859E5C2FA2207F47E525D2((&V_2), (void*)((uintptr_t)L_5), L_6, NULL);
-			}
-
-IL_0029_1:
-			{
-				int32_t L_7 = ___2_controlMode;
-				int32_t L_8 = ___3_scalingMode;
-				bool L_9;
-				L_9 = Handheld_PlayFullScreenMovie_Bindings_Injected_m6466BFB205726BC150035CDC6D2C61431DDB4744((&V_2), (&___1_bgColor), L_7, L_8, NULL);
-				V_3 = L_9;
-				goto IL_003c;
-			}
-		}
-		catch(Il2CppExceptionWrapper& e)
-		{
-			__finallyBlock.StoreException(e.ex);
-		}
-	}
-
-IL_003c:
-	{
-		bool L_10 = V_3;
-		return L_10;
-	}
-}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Handheld_Vibrate_m820B68A9A3A1C5C0173B99A94C2054778BC3A2F9 (const RuntimeMethod* method) 
 {
 	typedef void (*Handheld_Vibrate_m820B68A9A3A1C5C0173B99A94C2054778BC3A2F9_ftn) ();
@@ -19577,102 +19376,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Handheld_Vibrate_m820B68A9A3A1C5C0173B99
 	if (!_il2cpp_icall_func)
 	_il2cpp_icall_func = (Handheld_Vibrate_m820B68A9A3A1C5C0173B99A94C2054778BC3A2F9_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.Handheld::Vibrate()");
 	_il2cpp_icall_func();
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Handheld_get_use32BitDisplayBuffer_m88B974DAD3DD206C92BEB7FB159B0B298FDCE173 (const RuntimeMethod* method) 
-{
-	bool V_0 = false;
-	{
-		bool L_0;
-		L_0 = Handheld_GetUse32BitDisplayBuffer_Bindings_m171A3754FA6A98255915C3DDA5B6D3C14DE36778(NULL);
-		V_0 = L_0;
-		goto IL_0009;
-	}
-
-IL_0009:
-	{
-		bool L_1 = V_0;
-		return L_1;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Handheld_set_use32BitDisplayBuffer_m92843C127542994E44DD0D52AB0D3B9A203AEC26 (bool ___0_value, const RuntimeMethod* method) 
-{
-	{
-		return;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Handheld_GetUse32BitDisplayBuffer_Bindings_m171A3754FA6A98255915C3DDA5B6D3C14DE36778 (const RuntimeMethod* method) 
-{
-	typedef bool (*Handheld_GetUse32BitDisplayBuffer_Bindings_m171A3754FA6A98255915C3DDA5B6D3C14DE36778_ftn) ();
-	static Handheld_GetUse32BitDisplayBuffer_Bindings_m171A3754FA6A98255915C3DDA5B6D3C14DE36778_ftn _il2cpp_icall_func;
-	if (!_il2cpp_icall_func)
-	_il2cpp_icall_func = (Handheld_GetUse32BitDisplayBuffer_Bindings_m171A3754FA6A98255915C3DDA5B6D3C14DE36778_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.Handheld::GetUse32BitDisplayBuffer_Bindings()");
-	bool icallRetVal = _il2cpp_icall_func();
-	return icallRetVal;
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Handheld_SetActivityIndicatorStyleImpl_Bindings_m73CAFADCB79BBB94FABF363AC853B238DEEB872E (int32_t ___0_style, const RuntimeMethod* method) 
-{
-	typedef void (*Handheld_SetActivityIndicatorStyleImpl_Bindings_m73CAFADCB79BBB94FABF363AC853B238DEEB872E_ftn) (int32_t);
-	static Handheld_SetActivityIndicatorStyleImpl_Bindings_m73CAFADCB79BBB94FABF363AC853B238DEEB872E_ftn _il2cpp_icall_func;
-	if (!_il2cpp_icall_func)
-	_il2cpp_icall_func = (Handheld_SetActivityIndicatorStyleImpl_Bindings_m73CAFADCB79BBB94FABF363AC853B238DEEB872E_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.Handheld::SetActivityIndicatorStyleImpl_Bindings(System.Int32)");
-	_il2cpp_icall_func(___0_style);
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Handheld_SetActivityIndicatorStyle_m0A3985717E4AFDAEEE31115A433734C6D4C23DE1 (int32_t ___0_style, const RuntimeMethod* method) 
-{
-	{
-		int32_t L_0 = ___0_style;
-		Handheld_SetActivityIndicatorStyleImpl_Bindings_m73CAFADCB79BBB94FABF363AC853B238DEEB872E(L_0, NULL);
-		return;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Handheld_GetActivityIndicatorStyle_m375FAA049697623DA10B72D99589FEC5E7B65FDF (const RuntimeMethod* method) 
-{
-	typedef int32_t (*Handheld_GetActivityIndicatorStyle_m375FAA049697623DA10B72D99589FEC5E7B65FDF_ftn) ();
-	static Handheld_GetActivityIndicatorStyle_m375FAA049697623DA10B72D99589FEC5E7B65FDF_ftn _il2cpp_icall_func;
-	if (!_il2cpp_icall_func)
-	_il2cpp_icall_func = (Handheld_GetActivityIndicatorStyle_m375FAA049697623DA10B72D99589FEC5E7B65FDF_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.Handheld::GetActivityIndicatorStyle()");
-	int32_t icallRetVal = _il2cpp_icall_func();
-	return icallRetVal;
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Handheld_StartActivityIndicator_m7DDD6C7DB1BDA69DDDB75B14293BBFE4FC06BD23 (const RuntimeMethod* method) 
-{
-	typedef void (*Handheld_StartActivityIndicator_m7DDD6C7DB1BDA69DDDB75B14293BBFE4FC06BD23_ftn) ();
-	static Handheld_StartActivityIndicator_m7DDD6C7DB1BDA69DDDB75B14293BBFE4FC06BD23_ftn _il2cpp_icall_func;
-	if (!_il2cpp_icall_func)
-	_il2cpp_icall_func = (Handheld_StartActivityIndicator_m7DDD6C7DB1BDA69DDDB75B14293BBFE4FC06BD23_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.Handheld::StartActivityIndicator()");
-	_il2cpp_icall_func();
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Handheld_StopActivityIndicator_mD6F64D7E13B7975991D3E2D932753A25F7AAAA31 (const RuntimeMethod* method) 
-{
-	typedef void (*Handheld_StopActivityIndicator_mD6F64D7E13B7975991D3E2D932753A25F7AAAA31_ftn) ();
-	static Handheld_StopActivityIndicator_mD6F64D7E13B7975991D3E2D932753A25F7AAAA31_ftn _il2cpp_icall_func;
-	if (!_il2cpp_icall_func)
-	_il2cpp_icall_func = (Handheld_StopActivityIndicator_mD6F64D7E13B7975991D3E2D932753A25F7AAAA31_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.Handheld::StopActivityIndicator()");
-	_il2cpp_icall_func();
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Handheld_ClearShaderCache_m645963A98976CCAD80B76B0A7E5139D0CA9A2160 (const RuntimeMethod* method) 
-{
-	typedef void (*Handheld_ClearShaderCache_m645963A98976CCAD80B76B0A7E5139D0CA9A2160_ftn) ();
-	static Handheld_ClearShaderCache_m645963A98976CCAD80B76B0A7E5139D0CA9A2160_ftn _il2cpp_icall_func;
-	if (!_il2cpp_icall_func)
-	_il2cpp_icall_func = (Handheld_ClearShaderCache_m645963A98976CCAD80B76B0A7E5139D0CA9A2160_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.Handheld::ClearShaderCache()");
-	_il2cpp_icall_func();
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Handheld__ctor_mF033CE507E75E37CBDB89F7DA67436B9F885C494 (Handheld_tD0463F933E6DBCDBCC1147383C488C9E99FCA0D3* __this, const RuntimeMethod* method) 
-{
-	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
-		return;
-	}
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Handheld_PlayFullScreenMovie_Bindings_Injected_m6466BFB205726BC150035CDC6D2C61431DDB4744 (ManagedSpanWrapper_tE7FC4BBB631B130757F8DEB15853D98FD3D5DC0E* ___0_path, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_bgColor, int32_t ___2_controlMode, int32_t ___3_scalingMode, const RuntimeMethod* method) 
-{
-	typedef bool (*Handheld_PlayFullScreenMovie_Bindings_Injected_m6466BFB205726BC150035CDC6D2C61431DDB4744_ftn) (ManagedSpanWrapper_tE7FC4BBB631B130757F8DEB15853D98FD3D5DC0E*, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*, int32_t, int32_t);
-	static Handheld_PlayFullScreenMovie_Bindings_Injected_m6466BFB205726BC150035CDC6D2C61431DDB4744_ftn _il2cpp_icall_func;
-	if (!_il2cpp_icall_func)
-	_il2cpp_icall_func = (Handheld_PlayFullScreenMovie_Bindings_Injected_m6466BFB205726BC150035CDC6D2C61431DDB4744_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.Handheld::PlayFullScreenMovie_Bindings_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Color&,UnityEngine.FullScreenMovieControlMode,UnityEngine.FullScreenMovieScalingMode)");
-	bool icallRetVal = _il2cpp_icall_func(___0_path, ___1_bgColor, ___2_controlMode, ___3_scalingMode);
-	return icallRetVal;
 }
 #ifdef __clang__
 #pragma clang diagnostic pop
@@ -29524,24 +29227,6 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t RenderTextureDescriptor_g
 	{
 		int32_t L_0 = __this->___U3CmemorylessU3Ek__BackingField;
 		return L_0;
-	}
-}
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_black_mB50217951591A045844C61E7FF31EEE3FEF16737_inline (const RuntimeMethod* method) 
-{
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
-		memset((&L_0), 0, sizeof(L_0));
-		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (0.0f), (0.0f), (0.0f), (1.0f), NULL);
-		V_0 = L_0;
-		goto IL_001d;
-	}
-
-IL_001d:
-	{
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_1 = V_0;
-		return L_1;
 	}
 }
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Logger_set_logHandler_mD2A80ADC7D4155C91B68EAE1FDBD7ECBF6DB49D3_inline (Logger_t608FFEA1E140B6BE2CCB01C86ACB219533C172A0* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 

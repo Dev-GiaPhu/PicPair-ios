@@ -826,10 +826,6 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_AndroidJNI_CallStaticStringMethodUnsafeInternal_Injected();
 		Register_UnityEngine_AndroidJNI_CallStaticStringMethodUnsafeInternal_Injected();
 
-		//System.Void UnityEngine.AndroidJNI::CallStaticVoidMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)
-		void Register_UnityEngine_AndroidJNI_CallStaticVoidMethodUnsafe();
-		Register_UnityEngine_AndroidJNI_CallStaticVoidMethodUnsafe();
-
 		//System.Void UnityEngine.AndroidJNI::CallStringMethodUnsafeInternal_Injected(System.IntPtr,System.IntPtr,UnityEngine.jvalue*,UnityEngine.AndroidJNI/JStringBinding&)
 		void Register_UnityEngine_AndroidJNI_CallStringMethodUnsafeInternal_Injected();
 		Register_UnityEngine_AndroidJNI_CallStringMethodUnsafeInternal_Injected();
@@ -878,89 +874,9 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_AndroidJNI_ReleaseStringChars_Injected();
 		Register_UnityEngine_AndroidJNI_ReleaseStringChars_Injected();
 
-		//System.Void UnityEngine.AndroidJNI::SetBooleanField(System.IntPtr,System.IntPtr,System.Boolean)
-		void Register_UnityEngine_AndroidJNI_SetBooleanField();
-		Register_UnityEngine_AndroidJNI_SetBooleanField();
-
-		//System.Void UnityEngine.AndroidJNI::SetCharField(System.IntPtr,System.IntPtr,System.Char)
-		void Register_UnityEngine_AndroidJNI_SetCharField();
-		Register_UnityEngine_AndroidJNI_SetCharField();
-
-		//System.Void UnityEngine.AndroidJNI::SetDoubleField(System.IntPtr,System.IntPtr,System.Double)
-		void Register_UnityEngine_AndroidJNI_SetDoubleField();
-		Register_UnityEngine_AndroidJNI_SetDoubleField();
-
-		//System.Void UnityEngine.AndroidJNI::SetFloatField(System.IntPtr,System.IntPtr,System.Single)
-		void Register_UnityEngine_AndroidJNI_SetFloatField();
-		Register_UnityEngine_AndroidJNI_SetFloatField();
-
-		//System.Void UnityEngine.AndroidJNI::SetIntField(System.IntPtr,System.IntPtr,System.Int32)
-		void Register_UnityEngine_AndroidJNI_SetIntField();
-		Register_UnityEngine_AndroidJNI_SetIntField();
-
-		//System.Void UnityEngine.AndroidJNI::SetLongField(System.IntPtr,System.IntPtr,System.Int64)
-		void Register_UnityEngine_AndroidJNI_SetLongField();
-		Register_UnityEngine_AndroidJNI_SetLongField();
-
 		//System.Void UnityEngine.AndroidJNI::SetObjectArrayElement(System.IntPtr,System.Int32,System.IntPtr)
 		void Register_UnityEngine_AndroidJNI_SetObjectArrayElement();
 		Register_UnityEngine_AndroidJNI_SetObjectArrayElement();
-
-		//System.Void UnityEngine.AndroidJNI::SetObjectField(System.IntPtr,System.IntPtr,System.IntPtr)
-		void Register_UnityEngine_AndroidJNI_SetObjectField();
-		Register_UnityEngine_AndroidJNI_SetObjectField();
-
-		//System.Void UnityEngine.AndroidJNI::SetSByteField(System.IntPtr,System.IntPtr,System.SByte)
-		void Register_UnityEngine_AndroidJNI_SetSByteField();
-		Register_UnityEngine_AndroidJNI_SetSByteField();
-
-		//System.Void UnityEngine.AndroidJNI::SetShortField(System.IntPtr,System.IntPtr,System.Int16)
-		void Register_UnityEngine_AndroidJNI_SetShortField();
-		Register_UnityEngine_AndroidJNI_SetShortField();
-
-		//System.Void UnityEngine.AndroidJNI::SetStaticBooleanField(System.IntPtr,System.IntPtr,System.Boolean)
-		void Register_UnityEngine_AndroidJNI_SetStaticBooleanField();
-		Register_UnityEngine_AndroidJNI_SetStaticBooleanField();
-
-		//System.Void UnityEngine.AndroidJNI::SetStaticCharField(System.IntPtr,System.IntPtr,System.Char)
-		void Register_UnityEngine_AndroidJNI_SetStaticCharField();
-		Register_UnityEngine_AndroidJNI_SetStaticCharField();
-
-		//System.Void UnityEngine.AndroidJNI::SetStaticDoubleField(System.IntPtr,System.IntPtr,System.Double)
-		void Register_UnityEngine_AndroidJNI_SetStaticDoubleField();
-		Register_UnityEngine_AndroidJNI_SetStaticDoubleField();
-
-		//System.Void UnityEngine.AndroidJNI::SetStaticFloatField(System.IntPtr,System.IntPtr,System.Single)
-		void Register_UnityEngine_AndroidJNI_SetStaticFloatField();
-		Register_UnityEngine_AndroidJNI_SetStaticFloatField();
-
-		//System.Void UnityEngine.AndroidJNI::SetStaticIntField(System.IntPtr,System.IntPtr,System.Int32)
-		void Register_UnityEngine_AndroidJNI_SetStaticIntField();
-		Register_UnityEngine_AndroidJNI_SetStaticIntField();
-
-		//System.Void UnityEngine.AndroidJNI::SetStaticLongField(System.IntPtr,System.IntPtr,System.Int64)
-		void Register_UnityEngine_AndroidJNI_SetStaticLongField();
-		Register_UnityEngine_AndroidJNI_SetStaticLongField();
-
-		//System.Void UnityEngine.AndroidJNI::SetStaticObjectField(System.IntPtr,System.IntPtr,System.IntPtr)
-		void Register_UnityEngine_AndroidJNI_SetStaticObjectField();
-		Register_UnityEngine_AndroidJNI_SetStaticObjectField();
-
-		//System.Void UnityEngine.AndroidJNI::SetStaticSByteField(System.IntPtr,System.IntPtr,System.SByte)
-		void Register_UnityEngine_AndroidJNI_SetStaticSByteField();
-		Register_UnityEngine_AndroidJNI_SetStaticSByteField();
-
-		//System.Void UnityEngine.AndroidJNI::SetStaticShortField(System.IntPtr,System.IntPtr,System.Int16)
-		void Register_UnityEngine_AndroidJNI_SetStaticShortField();
-		Register_UnityEngine_AndroidJNI_SetStaticShortField();
-
-		//System.Void UnityEngine.AndroidJNI::SetStaticStringField_Injected(System.IntPtr,System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&)
-		void Register_UnityEngine_AndroidJNI_SetStaticStringField_Injected();
-		Register_UnityEngine_AndroidJNI_SetStaticStringField_Injected();
-
-		//System.Void UnityEngine.AndroidJNI::SetStringField_Injected(System.IntPtr,System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&)
-		void Register_UnityEngine_AndroidJNI_SetStringField_Injected();
-		Register_UnityEngine_AndroidJNI_SetStringField_Injected();
 
 	//End Registrations for type : UnityEngine.AndroidJNI
 
@@ -4609,34 +4525,6 @@ void RegisterAllStrippedInternalCalls()
 	//End Registrations for type : UnityEngine.GUIUtility
 
 	//Start Registrations for type : UnityEngine.Handheld
-
-		//System.Boolean UnityEngine.Handheld::GetUse32BitDisplayBuffer_Bindings()
-		void Register_UnityEngine_Handheld_GetUse32BitDisplayBuffer_Bindings();
-		Register_UnityEngine_Handheld_GetUse32BitDisplayBuffer_Bindings();
-
-		//System.Boolean UnityEngine.Handheld::PlayFullScreenMovie_Bindings_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Color&,UnityEngine.FullScreenMovieControlMode,UnityEngine.FullScreenMovieScalingMode)
-		void Register_UnityEngine_Handheld_PlayFullScreenMovie_Bindings_Injected();
-		Register_UnityEngine_Handheld_PlayFullScreenMovie_Bindings_Injected();
-
-		//System.Int32 UnityEngine.Handheld::GetActivityIndicatorStyle()
-		void Register_UnityEngine_Handheld_GetActivityIndicatorStyle();
-		Register_UnityEngine_Handheld_GetActivityIndicatorStyle();
-
-		//System.Void UnityEngine.Handheld::ClearShaderCache()
-		void Register_UnityEngine_Handheld_ClearShaderCache();
-		Register_UnityEngine_Handheld_ClearShaderCache();
-
-		//System.Void UnityEngine.Handheld::SetActivityIndicatorStyleImpl_Bindings(System.Int32)
-		void Register_UnityEngine_Handheld_SetActivityIndicatorStyleImpl_Bindings();
-		Register_UnityEngine_Handheld_SetActivityIndicatorStyleImpl_Bindings();
-
-		//System.Void UnityEngine.Handheld::StartActivityIndicator()
-		void Register_UnityEngine_Handheld_StartActivityIndicator();
-		Register_UnityEngine_Handheld_StartActivityIndicator();
-
-		//System.Void UnityEngine.Handheld::StopActivityIndicator()
-		void Register_UnityEngine_Handheld_StopActivityIndicator();
-		Register_UnityEngine_Handheld_StopActivityIndicator();
 
 		//System.Void UnityEngine.Handheld::Vibrate()
 		void Register_UnityEngine_Handheld_Vibrate();
