@@ -1,5 +1,11 @@
 name: Build IPA
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'Build-v1.4/**'
+      - '.github/workflows/ios.yml'
 jobs:
   ipa:
     runs-on: macos-latest
@@ -7,12 +13,12 @@ jobs:
       - uses: actions/checkout@v4
         with: { lfs: true }
       - run: |
-          cd Build
+          cd Build-v1.4
           xcodebuild -project Unity-iPhone.xcodeproj -scheme Unity-iPhone \
             -configuration Release -sdk iphoneos -derivedDataPath out \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
           mkdir Payload
           cp -r out/Build/Products/Release-iphoneos/*.app Payload/
-          zip -r PicPair.ipa Payload
+          zip -r PicPair-1.4.ipa Payload
       - uses: actions/upload-artifact@v4
-        with: { name: PicPair-ipa, path: Build/PicPair.ipa }
+        with: { name: PicPair-1.4-ipa, path: Build-v1.4/PicPair-1.4.ipa }

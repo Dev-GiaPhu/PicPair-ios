@@ -1,0 +1,5 @@
+System.Core.dll
+UnityEngine.AndroidJNIModule.dll
+UnityEngine.CoreModule.dll
+UnityEngine.JSONSerializeModule.dll
+mscorlib.dll
